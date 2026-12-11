@@ -1,0 +1,7 @@
+algorithm,seed,success_rate,collision_rate,average_steps,average_reward
+BFS,N/A,1.0,0.0,17.0,83.0
+Q-learning,42,1.0,0.0,17.0,83.0
+Q-learning,123,1.0,0.0,17.0,83.0
+Q-learning,456,1.0,0.0,17.0,83.0
+Q-learning,789,1.0,0.0,17.0,83.0
+Q-learning,2026,1.0,0.0,17.0,83.0
